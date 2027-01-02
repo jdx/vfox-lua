@@ -5,7 +5,7 @@ MISE_USE_VERSIONS_HOST = "0"
 
 [tools]
 actionlint = "latest"
-hk = { version = "latest", minimum_release_age = "0s" }
+hk = { version = "latest", minimum_release_age = "0s", workflow = ["release.yml", "release.yml@refs/heads/main"] }
 lua = "5.5.1"
 lua-language-server = "latest"
 pkl = "latest"
