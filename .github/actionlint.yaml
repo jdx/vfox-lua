@@ -1,0 +1,5 @@
+paths:
+  .github/workflows/dependency-updates.yml:
+    ignore:
+      # Remove once actionlint understands GitHub's queue option.
+      - 'unexpected key "queue" for "concurrency" section'
